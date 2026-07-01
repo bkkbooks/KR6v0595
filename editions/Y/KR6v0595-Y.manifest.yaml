@@ -1,0 +1,1952 @@
+canonical_identifier: bkk:krp/KR6v0595/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0595/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 青年的佛教
+  identifiers:
+    krp: KR6v0595
+    cbeta: Y18n0018
+    cbeta_old_id: Y18n0018
+    authorityid: CA0008337
+    json_key: Y0018
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y18/Y18n0018.xml
+    old_id: Y18n0018
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0595_001-Y.yaml, hash: 'sha256:53128647f813543dd1d7a95276b13bec9ae5e52250a227bb872855c33cdd5f9a'}
+  - {seq: 2, filename: KR6v0595_002-Y.yaml, hash: 'sha256:9c4c16219356f405e37a04d14af6999ab14e201c209a130c2bd6d633448c3cb4'}
+  - {seq: 3, filename: KR6v0595_003-Y.yaml, hash: 'sha256:0f983b8d638fab1b578e7bbbd714f54a02305dd7740a3c117a2dbf8d21f4facf'}
+  - {seq: 4, filename: KR6v0595_004-Y.yaml, hash: 'sha256:fe042efb9a613852e74834a218274aff847fb35862927b4b851ca9e058322b08'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0595_001-Y.markers.yaml, hash: 'sha256:4aa0b9e9b72ad1efeabd5cdc5d4f49711016b9b7d8d1e72fad5e9c735cb317ea'}
+  - {seq: 2, role: markers, filename: assets/KR6v0595_002-Y.markers.yaml, hash: 'sha256:ac501d3485ab2efae5de5d3fb964ba72b1f8e3d28a6a66988ee07ee3687c5063'}
+  - {seq: 3, role: markers, filename: assets/KR6v0595_003-Y.markers.yaml, hash: 'sha256:4504a91a4d6c9c89e271b5ce891c9cbd524da74f7f07559f7aa3b44ee981b072'}
+  - {seq: 4, role: markers, filename: assets/KR6v0595_004-Y.markers.yaml, hash: 'sha256:1d9e34e9556730265413eb24f67c8ee7e9e7c8099cb386050278481a7b090b5d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 6293
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 一、青年佛教運動小史——〈青年佛教與佛教青年〉之上
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: 一　舍衛城的佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-3
+    span:
+    - body
+    - 420
+    - 420
+  label: 二　佛教的新都
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-4
+    span:
+    - body
+    - 1665
+    - 1665
+  label: 三　世界佛教青年大會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-5
+    span:
+    - body
+    - 3222
+    - 3222
+  label: 四　告佛教青年
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-6
+    span:
+    - body
+    - 4002
+    - 4002
+  label: 五　青年宣教師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-7
+    span:
+    - body
+    - 4448
+    - 4448
+  label: 六　參加大乘佛教的青年比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0595_Y_001-mulu-8
+    span:
+    - body
+    - 5822
+    - 5822
+  label: 七　大乘佛教到達了南方的人間
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-juan-start
+    span:
+    - body
+    - 0
+    - 42101
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 二、青年佛教參訪記——〈青年佛教與佛教青年〉之下
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: 一　青年的參訪者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-3
+    span:
+    - body
+    - 1992
+    - 1992
+  label: 二　老實念佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-4
+    span:
+    - body
+    - 3045
+    - 3045
+  label: 三　佛教的名學者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-5
+    span:
+    - body
+    - 5230
+    - 5230
+  label: 四　入眾無礙
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-6
+    span:
+    - body
+    - 6447
+    - 6447
+  label: 五　語言學者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-7
+    span:
+    - body
+    - 7831
+    - 7831
+  label: 六　自淨其心是真佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-8
+    span:
+    - body
+    - 9185
+    - 9185
+  label: 七　理想的人生
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-9
+    span:
+    - body
+    - 10628
+    - 10628
+  label: 八　悲海情潮
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-10
+    span:
+    - body
+    - 12336
+    - 12336
+  label: 九　衝破時空的限礙
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-11
+    span:
+    - body
+    - 13121
+    - 13121
+  label: 十　烽火連天
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-12
+    span:
+    - body
+    - 15412
+    - 15412
+  label: 十一　佛化的美術教育者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-13
+    span:
+    - body
+    - 16251
+    - 16251
+  label: 十二　初出家的少年比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-14
+    span:
+    - body
+    - 17298
+    - 17298
+  label: 十三　聚沙為戲的數學家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-15
+    span:
+    - body
+    - 18624
+    - 18624
+  label: 十四　樂善好施的主婦
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-16
+    span:
+    - body
+    - 19592
+    - 19592
+  label: 十五　無遮大會
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-17
+    span:
+    - body
+    - 20313
+    - 20313
+  label: 十六　我的家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-18
+    span:
+    - body
+    - 21119
+    - 21119
+  label: 十七　身心健康與成佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-19
+    span:
+    - body
+    - 22068
+    - 22068
+  label: 十八　嚴刑善政的政治家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-20
+    span:
+    - body
+    - 23482
+    - 23482
+  label: 十九　王道樂土
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-21
+    span:
+    - body
+    - 24572
+    - 24572
+  label: 二十　不動心
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-22
+    span:
+    - body
+    - 25778
+    - 25778
+  label: 二一　祕密工作者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-23
+    span:
+    - body
+    - 26601
+    - 26601
+  label: 二二　鬻香長者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-24
+    span:
+    - body
+    - 27674
+    - 27674
+  label: 二三　航海家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-25
+    span:
+    - body
+    - 28594
+    - 28594
+  label: 二四　公正的法官
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-26
+    span:
+    - body
+    - 29524
+    - 29524
+  label: 二五　戰時的尼園
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-27
+    span:
+    - body
+    - 30278
+    - 30278
+  label: 二六　好客的女郎
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-28
+    span:
+    - body
+    - 31160
+    - 31160
+  label: 二七　栴檀佛塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-29
+    span:
+    - body
+    - 31821
+    - 31821
+  label: 二八　普遍的救護、迅速的行動
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-30
+    span:
+    - body
+    - 32868
+    - 32868
+  label: 二九　兩付手腕、一樣面目
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-31
+    span:
+    - body
+    - 33505
+    - 33505
+  label: 三十　姊姊與弟弟
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-32
+    span:
+    - body
+    - 34451
+    - 34451
+  label: 三一　彌勒樓閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-33
+    span:
+    - body
+    - 39079
+    - 39079
+  label: 三二　參學歸來
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0595_Y_002-mulu-34
+    span:
+    - body
+    - 41921
+    - 41921
+  label: 三三　一片讚佛聲
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-juan-start
+    span:
+    - body
+    - 0
+    - 8916
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 三、初級佛學教科書
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 一．一　佛是我們的救主
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-3
+    span:
+    - body
+    - 16
+    - 16
+  label: 一．二　法是救人的方法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-4
+    span:
+    - body
+    - 25
+    - 25
+  label: 一．三　僧是我們的導師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-5
+    span:
+    - body
+    - 34
+    - 34
+  label: 一．四　我歸依了三寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-6
+    span:
+    - body
+    - 42
+    - 42
+  label: 一．五　爸爸給我講佛的故事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-7
+    span:
+    - body
+    - 53
+    - 53
+  label: 一．六　我們上佛學課
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-8
+    span:
+    - body
+    - 61
+    - 61
+  label: 一．七　孝敬我們的父母
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-9
+    span:
+    - body
+    - 70
+    - 70
+  label: 一．八　我們要愛護動物
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-10
+    span:
+    - body
+    - 79
+    - 79
+  label: 一．九　我參加法會
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-11
+    span:
+    - body
+    - 86
+    - 86
+  label: 一．十　我向教旗敬禮
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-12
+    span:
+    - body
+    - 94
+    - 94
+  label: 一．十一　我學習敬佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-13
+    span:
+    - body
+    - 102
+    - 102
+  label: 一．十二　媽媽給我的年禮
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-14
+    span:
+    - body
+    - 112
+    - 112
+  label: 二．一　讚佛歌
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-15
+    span:
+    - body
+    - 139
+    - 139
+  label: 二．二　佛的生日
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-16
+    span:
+    - body
+    - 176
+    - 176
+  label: 二．三　臘八粥
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-17
+    span:
+    - body
+    - 211
+    - 211
+  label: 二．四　到佛寺裡去
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-18
+    span:
+    - body
+    - 256
+    - 256
+  label: 二．五　佛歡喜的東西
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-19
+    span:
+    - body
+    - 297
+    - 297
+  label: 二．六　怎樣聽佛法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-20
+    span:
+    - body
+    - 335
+    - 335
+  label: 二．七　不可說謊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-21
+    span:
+    - body
+    - 378
+    - 378
+  label: 二．八　行住坐臥
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-22
+    span:
+    - body
+    - 418
+    - 418
+  label: 二．九　清淨
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-23
+    span:
+    - body
+    - 451
+    - 451
+  label: 二．十　早起
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-24
+    span:
+    - body
+    - 486
+    - 486
+  label: 二．十一　平安的睡了
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-25
+    span:
+    - body
+    - 524
+    - 524
+  label: 二．十二　三歸依
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-26
+    span:
+    - body
+    - 560
+    - 560
+  label: 三．一　我與佛有緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-27
+    span:
+    - body
+    - 598
+    - 598
+  label: 三．二　貪心的孩子
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-28
+    span:
+    - body
+    - 652
+    - 652
+  label: 三．三　空著手回來
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-29
+    span:
+    - body
+    - 702
+    - 702
+  label: 三．四　作工
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-30
+    span:
+    - body
+    - 740
+    - 740
+  label: 三．五　出家人的工作
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-31
+    span:
+    - body
+    - 794
+    - 794
+  label: 三．六　勤勞好
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-32
+    span:
+    - body
+    - 844
+    - 844
+  label: 三．七　佛報母恩的故事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-33
+    span:
+    - body
+    - 895
+    - 895
+  label: 三．八　佛報父恩的故事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-34
+    span:
+    - body
+    - 944
+    - 944
+  label: 三．九　罵人罵了自己
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-35
+    span:
+    - body
+    - 999
+    - 999
+  label: 三．十　愛護動物
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-36
+    span:
+    - body
+    - 1046
+    - 1046
+  label: 三．十一　數羅漢
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-37
+    span:
+    - body
+    - 1097
+    - 1097
+  label: 三．十二　簡要的佛法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-38
+    span:
+    - body
+    - 1149
+    - 1149
+  label: 四．一　恭喜恭喜
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-39
+    span:
+    - body
+    - 1203
+    - 1203
+  label: 四．二　念佛會
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-40
+    span:
+    - body
+    - 1258
+    - 1258
+  label: 四．三　佛化家庭
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-41
+    span:
+    - body
+    - 1311
+    - 1311
+  label: 四．四　因果
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-42
+    span:
+    - body
+    - 1368
+    - 1368
+  label: 四．五　佛法像鏡子
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-43
+    span:
+    - body
+    - 1421
+    - 1421
+  label: 四．六　老牛乞命
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-44
+    span:
+    - body
+    - 1490
+    - 1490
+  label: 四．七　遠足
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-45
+    span:
+    - body
+    - 1545
+    - 1545
+  label: 四．八　敬禮
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-46
+    span:
+    - body
+    - 1594
+    - 1594
+  label: 四．九　要尊敬出家人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-47
+    span:
+    - body
+    - 1671
+    - 1671
+  label: 四．十　不要失望
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-48
+    span:
+    - body
+    - 1729
+    - 1729
+  label: 四．十一　怕什麼
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-49
+    span:
+    - body
+    - 1801
+    - 1801
+  label: 四．十二　好寶寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-50
+    span:
+    - body
+    - 1865
+    - 1865
+  label: 五．一　佛誕慶祝會
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-51
+    span:
+    - body
+    - 1957
+    - 1957
+  label: 五．二　佛的家
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-52
+    span:
+    - body
+    - 2055
+    - 2055
+  label: 五．三　信心
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-53
+    span:
+    - body
+    - 2133
+    - 2133
+  label: 五．四　給孤獨長者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-54
+    span:
+    - body
+    - 2234
+    - 2234
+  label: 五．五　布施的功德
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-55
+    span:
+    - body
+    - 2334
+    - 2334
+  label: 五．六　蛇頭與蛇尾
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-56
+    span:
+    - body
+    - 2429
+    - 2429
+  label: 五．七　孔雀王的故事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-57
+    span:
+    - body
+    - 2532
+    - 2532
+  label: 五．八　看護病人
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-58
+    span:
+    - body
+    - 2610
+    - 2610
+  label: 五．九　覺民病了
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-59
+    span:
+    - body
+    - 2713
+    - 2713
+  label: 五．十　木魚
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-60
+    span:
+    - body
+    - 2806
+    - 2806
+  label: 五．十一　喝醉了酒的優陀夷
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-61
+    span:
+    - body
+    - 2894
+    - 2894
+  label: 五．十二　小小的過失
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-62
+    span:
+    - body
+    - 2990
+    - 2990
+  label: 六．一　釋尊出家的故事（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-63
+    span:
+    - body
+    - 3104
+    - 3104
+  label: 六．二　釋尊出家的故事（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-64
+    span:
+    - body
+    - 3241
+    - 3241
+  label: 六．三　摸象
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-65
+    span:
+    - body
+    - 3381
+    - 3381
+  label: 六．四　猴子捉月亮
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-66
+    span:
+    - body
+    - 3503
+    - 3503
+  label: 六．五　愛祖國的釋尊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-67
+    span:
+    - body
+    - 3635
+    - 3635
+  label: 六．六　歸依三寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-68
+    span:
+    - body
+    - 3734
+    - 3734
+  label: 六．七　五戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-69
+    span:
+    - body
+    - 3835
+    - 3835
+  label: 六．八　不要迷信
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-70
+    span:
+    - body
+    - 3959
+    - 3959
+  label: 六．九　敬法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-71
+    span:
+    - body
+    - 4077
+    - 4077
+  label: 六．十　卍、法輪、蓮花
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-72
+    span:
+    - body
+    - 4218
+    - 4218
+  label: 六．十一　鬱闍迦（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-73
+    span:
+    - body
+    - 4334
+    - 4334
+  label: 六．十二　鬱闍迦（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-74
+    span:
+    - body
+    - 4453
+    - 4453
+  label: 七．一　釋尊的修學生活
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-75
+    span:
+    - body
+    - 4634
+    - 4634
+  label: 七．二　釋尊成佛了
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-76
+    span:
+    - body
+    - 4779
+    - 4779
+  label: 七．三　尊敬長老的故事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-77
+    span:
+    - body
+    - 4954
+    - 4954
+  label: 七．四　孝養父母的菩薩
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-78
+    span:
+    - body
+    - 5132
+    - 5132
+  label: 七．五　種福田
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-79
+    span:
+    - body
+    - 5280
+    - 5280
+  label: 七．六　佛教的四眾弟子
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-80
+    span:
+    - body
+    - 5442
+    - 5442
+  label: 七．七　小鳥恢復了自由
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-81
+    span:
+    - body
+    - 5615
+    - 5615
+  label: 七．八　放生的池園
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-82
+    span:
+    - body
+    - 5781
+    - 5781
+  label: 七．九　佛是神的老師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-83
+    span:
+    - body
+    - 5941
+    - 5941
+  label: 七．十　模範的傳教者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-84
+    span:
+    - body
+    - 6121
+    - 6121
+  label: 七．十一　精進
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-85
+    span:
+    - body
+    - 6298
+    - 6298
+  label: 七．十二　好公民
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-86
+    span:
+    - body
+    - 6468
+    - 6468
+  label: 八．一　釋尊的弘傳佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-87
+    span:
+    - body
+    - 6645
+    - 6645
+  label: 八．二　釋尊的入涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-88
+    span:
+    - body
+    - 6859
+    - 6859
+  label: 八．三　大迦葉與阿難
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-89
+    span:
+    - body
+    - 7079
+    - 7079
+  label: 八．四　四諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-90
+    span:
+    - body
+    - 7291
+    - 7291
+  label: 八．五　八正道
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-91
+    span:
+    - body
+    - 7452
+    - 7452
+  label: 八．六　小鳥救火
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-92
+    span:
+    - body
+    - 7672
+    - 7672
+  label: 八．七　煩惱
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-93
+    span:
+    - body
+    - 7853
+    - 7853
+  label: 八．八　懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-94
+    span:
+    - body
+    - 8068
+    - 8068
+  label: 八．九　狂人得救
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-95
+    span:
+    - body
+    - 8277
+    - 8277
+  label: 八．十　平等主義
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-96
+    span:
+    - body
+    - 8478
+    - 8478
+  label: 八．十一　輪王
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0595_Y_003-mulu-97
+    span:
+    - body
+    - 8701
+    - 8701
+  label: 八．十二　龍華三會
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-juan-start
+    span:
+    - body
+    - 0
+    - 16109
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 四、高級佛學教科書
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 一．一　佛經的編集
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-3
+    span:
+    - body
+    - 236
+    - 236
+  label: 一．二　佛教的樂曲
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-4
+    span:
+    - body
+    - 483
+    - 483
+  label: 一．三　那爛陀寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-5
+    span:
+    - body
+    - 723
+    - 723
+  label: 一．四　漢明帝的夢
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-6
+    span:
+    - body
+    - 975
+    - 975
+  label: 一．五　佛為伽彌尼說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-7
+    span:
+    - body
+    - 1268
+    - 1268
+  label: 一．六　因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-8
+    span:
+    - body
+    - 1495
+    - 1495
+  label: 一．七　修福與修慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-9
+    span:
+    - body
+    - 1735
+    - 1735
+  label: 一．八　大名長者
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-10
+    span:
+    - body
+    - 1984
+    - 1984
+  label: 一．九　輪迴歌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-11
+    span:
+    - body
+    - 2100
+    - 2100
+  label: 一．十　六道輪迴
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-12
+    span:
+    - body
+    - 2309
+    - 2309
+  label: 一．十一　鬼、神、天（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-13
+    span:
+    - body
+    - 2514
+    - 2514
+  label: 一．十二　鬼、神、天（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-14
+    span:
+    - body
+    - 2828
+    - 2828
+  label: 二．一　阿育王
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-15
+    span:
+    - body
+    - 3156
+    - 3156
+  label: 二．二　佛教的南傳與北傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-16
+    span:
+    - body
+    - 3480
+    - 3480
+  label: 二．三　五戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-17
+    span:
+    - body
+    - 3820
+    - 3820
+  label: 二．四　十善
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-18
+    span:
+    - body
+    - 4159
+    - 4159
+  label: 二．五　家家彌陀、戶戶觀音（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-19
+    span:
+    - body
+    - 4469
+    - 4469
+  label: 二．六　家家彌陀、戶戶觀音（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-20
+    span:
+    - body
+    - 4768
+    - 4768
+  label: 二．七　佛法救世的目標
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-21
+    span:
+    - body
+    - 5048
+    - 5048
+  label: 二．八　龍樹與無著
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-22
+    span:
+    - body
+    - 5351
+    - 5351
+  label: 二．九　前生與後世的開示
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-23
+    span:
+    - body
+    - 5663
+    - 5663
+  label: 二．十　深山的古城
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-24
+    span:
+    - body
+    - 5936
+    - 5936
+  label: 二．十一　叢林巡禮（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-25
+    span:
+    - body
+    - 6290
+    - 6290
+  label: 二．十二　叢林巡禮（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-26
+    span:
+    - body
+    - 6604
+    - 6604
+  label: 三．一　盂蘭盆會
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-27
+    span:
+    - body
+    - 6959
+    - 6959
+  label: 三．二　善財與龍女
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-28
+    span:
+    - body
+    - 7318
+    - 7318
+  label: 三．三　自救與救他
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-29
+    span:
+    - body
+    - 7676
+    - 7676
+  label: 三．四　發大心
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-30
+    span:
+    - body
+    - 8045
+    - 8045
+  label: 三．五　跛子與瞎子
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-31
+    span:
+    - body
+    - 8390
+    - 8390
+  label: 三．六　六度
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-32
+    span:
+    - body
+    - 8764
+    - 8764
+  label: 三．七　商主
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-33
+    span:
+    - body
+    - 9113
+    - 9113
+  label: 三．八　鳩摩羅什
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-34
+    span:
+    - body
+    - 9513
+    - 9513
+  label: 三．九　達摩與慧能
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-35
+    span:
+    - body
+    - 9858
+    - 9858
+  label: 三．十　中國佛教的向外傳布
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-36
+    span:
+    - body
+    - 10230
+    - 10230
+  label: 三．十一　十大行願（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-37
+    span:
+    - body
+    - 10647
+    - 10647
+  label: 三．十二　十大行願（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-38
+    span:
+    - body
+    - 10979
+    - 10979
+  label: 四．一　當來下生彌勒佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-39
+    span:
+    - body
+    - 11422
+    - 11422
+  label: 四．二　青獅與白象
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-40
+    span:
+    - body
+    - 11906
+    - 11906
+  label: 四．三　舍利塔與佛像
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-41
+    span:
+    - body
+    - 12364
+    - 12364
+  label: 四．四　四諦（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-42
+    span:
+    - body
+    - 12798
+    - 12798
+  label: 四．五　四諦（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-43
+    span:
+    - body
+    - 13257
+    - 13257
+  label: 四．六　玄奘
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-44
+    span:
+    - body
+    - 13729
+    - 13729
+  label: 四．七　大乘八宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-45
+    span:
+    - body
+    - 14191
+    - 14191
+  label: 四．八　愛護動物的商討（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-46
+    span:
+    - body
+    - 14621
+    - 14621
+  label: 四．九　愛護動物的商討（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-47
+    span:
+    - body
+    - 15115
+    - 15115
+  label: 四．十　熱誠護法的法琳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-48
+    span:
+    - body
+    - 15558
+    - 15558
+  label: 四．十一　中國佛教的近代大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0595_Y_004-mulu-49
+    span:
+    - body
+    - 15938
+    - 15938
+  label: 四．十二　讚仰三寶之歌
+  type: mulu
+  level: 1
+hash: sha256:de81976c7bf79c00ff36ee6ff60037a65f44de0b82898c650c3721b82902979d
