@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0595/v1
 canonical_location: https://kanripo.org/bkk/KR6v0595/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 青年的佛教
   source:
@@ -18,15 +18,15 @@ editions:
 - short: 'Y'
 assets:
   parts:
-  - {seq: 1, filename: KR6v0595_001.yaml, hash: 'sha256:53128647f813543dd1d7a95276b13bec9ae5e52250a227bb872855c33cdd5f9a'}
-  - {seq: 2, filename: KR6v0595_002.yaml, hash: 'sha256:9c4c16219356f405e37a04d14af6999ab14e201c209a130c2bd6d633448c3cb4'}
-  - {seq: 3, filename: KR6v0595_003.yaml, hash: 'sha256:0f983b8d638fab1b578e7bbbd714f54a02305dd7740a3c117a2dbf8d21f4facf'}
-  - {seq: 4, filename: KR6v0595_004.yaml, hash: 'sha256:fe042efb9a613852e74834a218274aff847fb35862927b4b851ca9e058322b08'}
+  - {seq: 1, filename: KR6v0595_001.yaml, hash: 'sha256:15868a82de9c8fbfdb31582e268a05b1c68cf8a1f4198b6a92bcbc8658fa08b6'}
+  - {seq: 2, filename: KR6v0595_002.yaml, hash: 'sha256:b852d542b258655a134d2f65e50fdbf4ee674eacb07680df8b15ccfa1d0e37d5'}
+  - {seq: 3, filename: KR6v0595_003.yaml, hash: 'sha256:2f6fb94d65311cb53d2a3bc38c8130ba7570a2539f486263c90dfc0fa55b09c7'}
+  - {seq: 4, filename: KR6v0595_004.yaml, hash: 'sha256:8bd8b513774e4e8cb10b830be4d686207c618825a78671268244f76d62164ac9'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0595_001.markers.yaml, hash: 'sha256:b1dbe5c728c1d9fe7d5b903822964f7108602fdacb60f748b85290f362c38353'}
-  - {seq: 2, role: markers, filename: assets/KR6v0595_002.markers.yaml, hash: 'sha256:3f8ec0146e628201768ae59a0aa5573025ff0f8c15734aa639851c02ec8a4283'}
-  - {seq: 3, role: markers, filename: assets/KR6v0595_003.markers.yaml, hash: 'sha256:ef944c5fdc3c63d2748f61d4ac7d0925f1aa2fe475cd2206d1e66e8d6f0115d6'}
-  - {seq: 4, role: markers, filename: assets/KR6v0595_004.markers.yaml, hash: 'sha256:3f488953420570892ed9bd9260c626508c7a43a0f6a06d455730e70f4f9a4cc3'}
+  - {seq: 1, role: markers, filename: assets/KR6v0595_001.markers.yaml, hash: 'sha256:eb19c9ac00772bce8a8f21f99518ade77877fff262e5196f59f508c5c8a1c67e'}
+  - {seq: 2, role: markers, filename: assets/KR6v0595_002.markers.yaml, hash: 'sha256:f0e96b02bcd1b276087322383121de545632f6447e68777578cbbd1acd08f3f2'}
+  - {seq: 3, role: markers, filename: assets/KR6v0595_003.markers.yaml, hash: 'sha256:0ea7b4d5f7ea6f2aa76b162a40152b9b734b266e95fd0fefce345ecec38a0fb9'}
+  - {seq: 4, role: markers, filename: assets/KR6v0595_004.markers.yaml, hash: 'sha256:1397b7f3fea19e83b78626e4dbcc704ab540dc44bdc996e01ef63da0d2748172'}
 table_of_contents:
 - ref:
     seq: 1
@@ -1948,4 +1948,7 @@ table_of_contents:
   label: 四．十二　讚仰三寶之歌
   type: mulu
   level: 1
-hash: sha256:1a53a4c8568c99f8905bd62ece67e39cbb6a2c53b027f5e527204542e0b9b237
+hash: sha256:d1f288233a77fdb391b5d5b63f92335dde6a7c0bb1e86e1ad474003815c593f1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
